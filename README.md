@@ -61,6 +61,12 @@ The primary screening process reduced the search space by 84.04% relative to the
 
 Six of the seven retrieved structures corresponding to known solid electrolyte compositions satisfied both primary screening criteria.
 
+### Screening Workflow and Results
+
+![Screening Results](Figures/Fig2_Screening_Results.png)
+
+![Thermodynamic Stability and Band Gap](Figures/Fig3_Stability_BandGap.png)
+
 ## 6. Machine Learning
 
 A Random Forest regression model was trained using elemental atomic fractions as input features and Materials Project band gaps as target values.
@@ -102,6 +108,10 @@ The Random Forest model reduced the mean absolute error by approximately 49.24% 
 
 These metrics were evaluated against the Materials Project band gap threshold of 2.0 eV.
 
+### Random Forest Prediction Performance
+
+![Random Forest Parity Plot](Figures/Fig1_RF_Parity_Plot.png)
+
 ## 7. Sensitivity Analysis
 
 The influence of screening thresholds was investigated using nine combinations of energy above hull and band gap criteria.
@@ -112,6 +122,10 @@ The influence of screening thresholds was investigated using nine combinations o
 | 0.050 | 5,102 | 3,463 | 2,025 |
 | 0.100 | 8,733 | 5,460 | 2,973 |
 
+### Sensitivity Analysis Heatmap
+
+![Sensitivity Analysis](Figures/Fig4_Sensitivity_Analysis.png)
+
 ## 8. Representative Candidates
 
 | Material | Family | E_hull (eV/atom) | Band Gap (eV) | Li (at.%) |
@@ -121,6 +135,18 @@ The influence of screening thresholds was investigated using nine combinations o
 | Li4GeS4 | Sulfide | 0.000 | 2.9683 | 44.44 |
 
 These materials were selected as representative candidates for further investigation, rather than experimentally validated solid electrolytes.
+
+### Additional Candidate Screening
+
+![Additional Screening](Figures/Fig5_Additional_Screening.png)
+
+### Distribution of Candidate Compositions
+
+![Material Families](Figures/Fig6_Material_Families.png)
+
+### Comparison of Shortlisted Materials
+
+![Shortlisted Materials](Figures/Fig7_Shortlisted_Materials.png)
 
 ## 9. How to Run
 
