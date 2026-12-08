@@ -1,0 +1,8 @@
+﻿theoretical,band_gap,is_metal,formation_energy_per_atom,energy_above_hull,is_stable,nsites,elements,nelements,composition,formula_pretty,volume,density,material_id,name,stability_pass,insulation_pass,screening_result
+True,2.3653,False,-1.199798971304761,0.018760533900000098,False,50,"['Ge', 'Li', 'P', 'S']",4,"{'Li': 20.0, 'Ge': 2.0, 'P': 4.0, 'S': 24.0}",Li10Ge(PS6)2,988.9962258482308,1.9771320778609656,mp-aaabnpuo,LGPS,True,True,PASS
+True,2.0551,False,-1.188692375304761,0.0298671299000004,False,50,"['Ge', 'Li', 'P', 'S']",4,"{'Li': 20.0, 'Ge': 2.0, 'P': 4.0, 'S': 24.0}",Li10Ge(PS6)2,977.4501587615295,2.0004868232724107,mp-aaabnpue,LGPS,True,True,PASS
+False,4.450799999999999,False,-3.1241169363888894,0.006846009531249031,False,96,"['La', 'Li', 'O', 'Zr']",4,"{'Li': 28.0, 'La': 12.0, 'Zr': 8.0, 'O': 48.0}",Li7La3Zr2O12,1112.6284765324503,5.013095019642673,mp-aaacbqoz,LLZO,True,True,PASS
+True,2.8095035353998923,False,-1.1817728621428567,0.0,True,32,"['Li', 'P', 'S']",3,"{'Li': 12.0, 'P': 4.0, 'S': 16.0}",Li3PS4,644.980015636747,1.8542669892124035,mp-aaacebzb,LPS,True,True,PASS
+True,2.9579000000000004,False,-1.1743522668303563,0.007420595312500389,False,8,"['Li', 'P', 'S']",3,"{'Li': 3.0, 'P': 1.0, 'S': 4.0}",Li3PS4,159.510987889477,1.8744244009785518,mp-aaafuprn,LPS,True,True,PASS
+True,2.8219000000000003,False,-1.167943095892857,0.013829766249999764,False,32,"['Li', 'P', 'S']",3,"{'Li': 12.0, 'P': 4.0, 'S': 16.0}",Li3PS4,641.378926570538,1.8646779651644652,mp-aaackkvs,LPS,True,True,PASS
+True,2.1375,False,-1.3205996093956036,0.0829463015384615,False,13,"['Cl', 'Li', 'P', 'S']",4,"{'Li': 6.0, 'P': 1.0, 'S': 5.0, 'Cl': 1.0}",Li6PS5Cl,271.55370202531924,1.6412406330226963,mp-aaacebzk,LPSC,False,True,FAIL
